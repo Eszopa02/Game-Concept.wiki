@@ -39,3 +39,4 @@ Welcome to the Game-Concept wiki!
 * [Unreal Engine Features](https://github.com/Eszopa02/Game-Concept/wiki/Unreal-Engine-Features)
 * [User Interface](https://github.com/Eszopa02/Game-Concept/wiki/User-Interface)
 * [What Prototype Will Include](https://github.com/Eszopa02/Game-Concept/wiki/What-Prototype-Will-Include)
+* [Research](https://github.com/Eszopa02/Game-Concept/wiki/Research)
